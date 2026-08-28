@@ -23,6 +23,35 @@ La aplicación utiliza Supabase como base de datos y dispone de migraciones SQL 
 | `website/` | Lógica del sitio web: APIs, controladores, modelos, repositorios, rutas y servicios. |
 | `server.js` | Archivo principal para iniciar y configurar el servidor Express. |
 
+Crear proyecto GIT:
+
+    > git init
+
+Logging:
+
+    > git config --global user.name "Nombre"
+    > git config --global user.email "email@gmail.com"
+
+Revisar commits:
+    > git log
+    > git log --oneline
+
+Crear rama:
+    > git checkout -b feature/prueba
+
+Ver ramas:
+    > git branch
+
+Cambiar rama
+    > git checkout #nombrerama
+
+Cambiar commit:
+    > git reset --hard #commit
+
+Cambiar remote:
+    > git remote add origin https://github.com/Flaboriiii/Repositorio-PrograWeb.git
+    > git remote set-url origin https://github.com/Flaboriiii/Repositorio-PrograWeb.git
+    > git remote -v
 
 Instalar dependencias:
 
@@ -31,3 +60,4 @@ Instalar dependencias:
 npm install -g vercel
 vercel login
 vercel --prod
+
